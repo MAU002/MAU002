@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @MAU002
-- 👀 I’m a web designer and a developer
-- 🌱 I' m a softwear engeneer actually.
+- 👀 I’m a web designer and a fullstack web developer and online applications.
+- 🌱 I as well make customised applications in the line of JavaScript and node.js.
 - 💞️ 
 - 📫 
 
